@@ -1,0 +1,9 @@
+DELETE http://127.0.0.1:8000/products/4
+Content-Type: application/json
+
+# {
+#     "name": "bat",
+#     "category":"hey",
+#     "price":107,
+#     "quantity" : 1502
+# }
